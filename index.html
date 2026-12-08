@@ -69,9 +69,9 @@ header.nav .wrap{display:flex;align-items:center;justify-content:space-between;h
 .hero{position:relative;padding:clamp(32px,4vw,56px) 0 clamp(56px,6vw,88px)}
 .hero .meta{display:flex;justify-content:space-between;gap:24px;font-size:15px;color:var(--text-3);margin-bottom:clamp(24px,3vw,40px)}
 .hero .stage{position:relative}
-.hero h1{position:relative;z-index:2;font-size:clamp(64px,13.4vw,232px)}
+.hero h1{position:relative;z-index:2;font-size:clamp(56px,9.4vw,164px)}
 .hero h1 span{display:block}
-.fan{position:absolute;z-index:1;right:1.5vw;bottom:3%;width:min(27vw,460px);aspect-ratio:808/632}
+.fan{position:absolute;z-index:1;right:3.5vw;top:6%;width:min(35vw,600px);aspect-ratio:808/632}
 .fan a,.fan div{position:absolute;inset:0;border-radius:var(--r-card);overflow:hidden;border:1.35px solid var(--line-strong);background:var(--surface);transition:transform .5s var(--ease)}
 .fan img,.work img{font-size:0;color:transparent}
 .fan img{width:100%;height:100%;object-fit:cover}
@@ -85,6 +85,7 @@ header.nav .wrap{display:flex;align-items:center;justify-content:space-between;h
 .hero .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-top:clamp(32px,4vw,56px)}
 .hero .foot p{font-size:clamp(18px,1.6vw,22px);line-height:1.5;color:var(--text-2);max-width:36ch}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+@media (min-width:981px){.hero .foot{flex-direction:column;align-items:flex-start;gap:28px}}
 
 /* ember tape */
 .tape{position:relative;z-index:3;background:var(--ember);color:var(--bg);transform:rotate(-2deg);width:104vw;margin:8px 0 0 -2vw;overflow:hidden;padding:14px 0}
@@ -112,8 +113,8 @@ header.nav{z-index:30}
 
 /* live 3D design-tool icons */
 .i3d{position:absolute;z-index:3;pointer-events:none;aspect-ratio:1;width:var(--s)}
-.fan .i-cursor{--s:56%;right:-20%;top:-42%}
-.fan .i-pen{--s:62%;left:-40%;bottom:-50%}
+.fan .i-cursor{--s:44%;right:-14%;top:-20%}
+.fan .i-pen{--s:46%;left:-24%;bottom:-36%}
 .about .wrap,#process .wrap,#work .wrap{position:relative}
 .about .i-pencil{--s:clamp(240px,31vw,500px);right:var(--gutter);top:-4vw}
 #work .i-type{--s:clamp(220px,26vw,420px);right:var(--gutter);top:-4vw}
